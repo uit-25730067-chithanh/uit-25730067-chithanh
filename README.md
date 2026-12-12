@@ -47,46 +47,13 @@ class AboutMe:
         self.current_focus = ["Python", "Cloud Engineering", "AI/ML"]
         self.interests = ["LLMs", "MLOps", "Prompt Engineering", "Dev Productivity"]
 
-        self.featured_projects = [
-            {
-                "name": "SS004-Team10-TicTacToe",
-                "focus": "Game AI, Minimax, Decision Theory",
-                "link": "https://github.com/uit-25730067-chithanh/SS004-Team10-TicTacToe"
-            },
-            {
-                "name": "CS115-Team05-Policy-Gradient",
-                "focus": "Reinforcement Learning, PyTorch, REINFORCE Policy Gradient",
-                "link": "https://github.com/uit-25730067-chithanh/CS115-Team05-Policy-Gradient"
-            },
-            {
-                "name": "AI002-Team22-Coffee-Farming",
-                "focus": "Responsible AI 5 Pillars, Crop & Price Forecasting System",
-                "link": "https://github.com/uit-25730067-chithanh/AI002-Team22-Coffee-Farming"
-            },
-            {
-                "name": "CS106-Team09-Fraud-Detection",
-                "focus": "Double-entry Bookkeeping Knowledge Representation, Imbalanced ML",
-                "link": "https://github.com/uit-25730067-chithanh/CS106-Team09-Fraud-Detection"
-            },
-            {
-                "name": "CS114-Team10-Elderly-Scam-Detection",
-                "focus": "Machine Learning & NLP, PhoBERT, Psychological Scam Defense",
-                "link": "https://github.com/uit-25730067-chithanh/CS114-Team10-Elderly-Scam-Detection"
-            },
-            {
-                "name": "CS112-BioLCS",
-                "focus": "Genomics Sequence Alignment, Hirschberg DP, 3D WebGL",
-                "link": "https://github.com/uit-25730067-chithanh/CS112-BioLCS"
-            }
-        ]
-
     def tech_stack(self):
         return {
             "Languages": ["Python", "TypeScript", "C++"],
             "Web": ["React", "Next.js", "Vue", "Nuxt.js", "Astro", "TailwindCSS"],
             "Backend": ["Node.js", "NestJS", "PostgreSQL", "MongoDB", "Redis", "Kafka"],
             "Infra": ["Docker", "GitHub Actions", "Vercel", "Railway", "AWS"],
-            "AI Tools": ["Jupyter", "Pandas", "scikit-learn", "LangChain"]
+            "AI Tools": ["Jupyter", "Pandas", "scikit-learn", "PyTorch", "ONNX", "LangChain"]
         }
 
     def connect(self):
@@ -108,9 +75,10 @@ print("Let's connect:", me.connect())
 | **[SS004-Team10-TicTacToe](https://github.com/uit-25730067-chithanh/SS004-Team10-TicTacToe)** | Game AI & Minimax | Game theory and Tic-Tac-Toe AI implementation leveraging the Minimax algorithm for optimal decision-making | [![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://uit-ace-tictactoe-game.vercel.app/) [![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=flat-square&logo=github)](https://github.com/uit-25730067-chithanh/SS004-Team10-TicTacToe) |
 | **[CS115-Team05-Policy-Gradient](https://github.com/uit-25730067-chithanh/CS115-Team05-Policy-Gradient)** | Reinforcement Learning | PyTorch implementation of REINFORCE Policy Gradient algorithm for Gymnasium classic control | [![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=flat-square&logo=github)](https://github.com/uit-25730067-chithanh/CS115-Team05-Policy-Gradient) |
 | **[AI002-Team22-Coffee-Farming](https://github.com/uit-25730067-chithanh/AI002-Team22-Coffee-Farming)** | Responsible AI & Agritech | Crop planning and coffee price forecasting system built on the 5 Pillars of Responsible AI | [![Slides](https://img.shields.io/badge/Slides-GitHub_Pages-222222?style=flat-square&logo=githubpages)](https://uit-25730067-chithanh.github.io/ai002-coffee-slide/) [![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=flat-square&logo=github)](https://github.com/uit-25730067-chithanh/AI002-Team22-Coffee-Farming) |
-| **[CS106-Team09-Fraud-Detection](https://github.com/uit-25730067-chithanh/CS106-Team09-Fraud-Detection)** | Knowledge Graph & ML | Financial fraud detection system using double-entry bookkeeping representation on extreme class-imbalanced data | [![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=flat-square&logo=github)](https://github.com/uit-25730067-chithanh/CS106-Team09-Fraud-Detection) |
-| **[CS114-Team10-Elderly-Scam-Detection](https://github.com/uit-25730067-chithanh/CS114-Team10-Elderly-Scam-Detection)** | Machine Learning & NLP | Psychological manipulation scam detection system protecting elderly Vietnamese users across 6 deception tactics | [![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://elderly-scam-detection.streamlit.app) [![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=flat-square&logo=github)](https://github.com/uit-25730067-chithanh/CS114-Team10-Elderly-Scam-Detection) |
-| **[CS112-BioLCS](https://github.com/uit-25730067-chithanh/CS112-BioLCS)** | Algorithms & 3D WebGL | Interactive plant genomics sequence alignment and LCS visualizer featuring Grid DP, 2-Row DP, Hirschberg, and 3D DNA Helix | [![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://biolcs.vercel.app) [![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=flat-square&logo=github)](https://github.com/uit-25730067-chithanh/CS112-BioLCS) |
+| **[CS106-Team09-Fraud-Detection](https://github.com/uit-25730067-chithanh/CS106-Team09-Fraud-Detection)** | Knowledge Graph & ML | Financial fraud detection system using double-entry bookkeeping representation on extreme class-imbalanced data | [![Demo Video](https://img.shields.io/badge/Demo_Video-Watch-red?style=flat-square&logo=youtube&logoColor=white)](https://aceteam-uit.vercel.app/l/70vGyu) [![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=flat-square&logo=github)](https://github.com/uit-25730067-chithanh/CS106-Team09-Fraud-Detection) |
+| **[CS114-Team10-Elderly-Scam-Detection](https://github.com/uit-25730067-chithanh/CS114-Team10-Elderly-Scam-Detection)** | Machine Learning & NLP | Psychological manipulation scam detection system protecting elderly Vietnamese users across 6 deception tactics | [![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://elderly-scam-detection.streamlit.app) [![Demo Video](https://img.shields.io/badge/Demo_Video-Watch-red?style=flat-square&logo=youtube&logoColor=white)](https://aceteam-uit.vercel.app/l/BhqvPH) [![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=flat-square&logo=github)](https://github.com/uit-25730067-chithanh/CS114-Team10-Elderly-Scam-Detection) |
+| **[CS112-BioLCS](https://github.com/uit-25730067-chithanh/CS112-BioLCS)** | Algorithms & 3D WebGL | Interactive plant genomics sequence alignment and LCS visualizer featuring Grid DP, 2-Row DP, Hirschberg, and 3D DNA Helix | [![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://biolcs.vercel.app) [![Demo Video](https://img.shields.io/badge/Demo_Video-YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/byLa-Dqlw0Q) [![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=flat-square&logo=github)](https://github.com/uit-25730067-chithanh/CS112-BioLCS) |
+| **[CE340-Team06-EdgeGuard-NIDS](https://github.com/uit-25730067-chithanh/CE340-Team06-EdgeGuard-NIDS)** | Edge AI & Network Security | Offline on-device NIDS protecting public Wi-Fi laptops via an INT8-quantized 1D-CNN (15.6 KB ONNX, 0.02 ms latency) and real-time host firewall isolation | [![Demo Video](https://img.shields.io/badge/Demo_Video-Watch-red?style=flat-square&logo=youtube&logoColor=white)](https://aceteam-uit.vercel.app/l/u4a0B4) [![Release](https://img.shields.io/badge/Release-v1.1.0-teal?style=flat-square&logo=github)](https://github.com/uit-25730067-chithanh/CE340-Team06-EdgeGuard-NIDS/releases/tag/v1.1.0) [![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=flat-square&logo=github)](https://github.com/uit-25730067-chithanh/CE340-Team06-EdgeGuard-NIDS) |
 
 ## 🧠 Tech Stack & Tools
 
